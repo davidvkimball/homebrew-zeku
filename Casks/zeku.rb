@@ -1,6 +1,6 @@
 cask "zeku" do
-  version "0.1.31"
-  sha256 "0bc26e33df44665ffc8d8831ddfbfb064b8f6168d48b778a39d76fda33d755a0"
+  version "0.1.32"
+  sha256 "e9162bf1b44c0166dcedf712bca149cb44fed3809cfc5936b1c5605282af718a"
 
   url "https://releases.zeku.dev/download/Zeku_#{version}_universal.dmg"
   name "Zeku"
